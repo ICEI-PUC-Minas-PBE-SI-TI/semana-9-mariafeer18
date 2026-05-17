@@ -1,13 +1,36 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <script src="script.js"></script>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <title>Mini Ecommerce</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+    <h1>Mini Ecommerce</h1>
+    <div class="controls">
+        <input type="text" id="search" placeholder="Buscar produto">
+
+        <select id="category">
+            <option value="Todas">Todas</option>
+        </select>
+
+        <button id="btnRender">Renderizar</button>
+    </div>
+
+    <div id="product-details">
+        <h2>Detalhes do Produto</h2>
+        <p>Selecione um produto para visualizar.</p>
+    </div>
+
+    <div id="product-list"></div>
+
+    <script src="script.js"></script>
 </body>
 </html>
