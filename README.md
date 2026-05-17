@@ -4,13 +4,13 @@ Nesta atividade, será desenvolvido um programa para praticar o uso de funções
 
 ## Informações Gerais
 
-- Nome:
-- Matrícula:
+- Nome: Maria Fernanda Flores Costa
+- Matrícula: 927423
 
 ## Prints do trabalho
 
-<<  COLOQUE A IMAGEM - TELA DE CARDS DE PRODUTOS - AQUI >>
+<<  ![CARDS RENDERIZADOS](public/img/printSemana9.png) >>
 
-<<  COLOQUE A IMAGEM - TELA DE DETALHE DO PRODUTO - AQUI >>
+<< ![DETALHES](public/img/printDetalhes.png) >>
 
-<<  COLOQUE A IMAGEM - TELA DO CONSOLE - AQUI >>
+<< ![CONSOLE](image.png) >>
